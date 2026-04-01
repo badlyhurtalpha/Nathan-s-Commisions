@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan's Commission Corner</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background: #fff8f0; color: #333; }
+        header { background: linear-gradient(90deg, #ffb347, #ffcc66); padding: 30px; text-align: center; color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        header h1 { margin: 0; font-size: 3em; text-shadow: 2px 2px rgba(0,0,0,0.2); }
+        header p { font-size: 1.2em; }
+        nav { background: #ffcc66; padding: 15px; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        nav a { margin: 0 15px; color: #333; text-decoration: none; font-weight: bold; font-size: 1.1em; transition: color 0.3s; }
+        nav a:hover { color: #ff7000; }
+        section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+        h2 { color: #ff8c00; text-align: center; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        th, td { border: 1px solid #f0d4b3; padding: 12px; text-align: left; }
+        th { background: #ffdf99; }
+        footer { background: linear-gradient(90deg, #ffb347, #ffcc66); padding: 20px; text-align: center; color: white; font-weight: bold; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; border-radius: 8px; }
+        .contact-form button { background: #ff8c00; color: white; border: none; padding: 12px 25px; border-radius: 8px; cursor: pointer; font-size: 1em; transition: background 0.3s; }
+        .contact-form button:hover { background: #ff7000; }
+        @media(max-width: 600px) { nav a { display: block; margin: 10px 0; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nathan's Commission Corner</h1>
+    <p>Custom Drawings & Coloring – Made Just for You!</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+    <h2>Services & Pricing</h2>
+    <h3>Drawings</h3>
+    <table>
+        <tr><th>Size / Detail</th><th>Price</th><th>Notes</th></tr>
+        <tr><td>Small Sketch / B&W</td><td>$3–$8</td><td>Quick & simple (~15–30 min)</td></tr>
+        <tr><td>Medium / Basic Color</td><td>$12–$22</td><td>Adds color (~1–2 hours)</td></tr>
+        <tr><td>Large / Detailed</td><td>$27–$57+</td><td>Intricate & full detail (2+ hours)</td></tr>
+    </table>
+    <p>Add-Ons: Extra character +$2–$3 | Detailed background +$7–$8 | Rush order +50%</p>
+
+    <h3>Coloring</h3>
+    <table>
+        <tr><th>Type</th><th>Price</th><th>Notes</th></tr>
+        <tr><td>Simple Coloring</td><td>$3–$8</td><td>Small piece, fast</td></tr>
+        <tr><td>Medium Coloring</td><td>$12–$22</td><td>Custom outline or more detail (~1–2 hours)</td></tr>
+        <tr><td>Detailed / Full Custom Color</td><td>$27–$47+</td><td>Includes shading & textures</td></tr>
+    </table>
+    <p>Add-Ons: Extra characters +$2–$3 | Special coloring style +$2–$8</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Nathan, a passionate artist who loves creating custom drawings and coloring just for you. I specialize in detailed and fun commissions for teens and adults. Stop by to see samples of my work!</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Commission Request" required></textarea>
+        <button type="submit">Send Request</button>
+    </form>
+    <p>Available locally – stop by to see samples!</p>
+</section>
+
+<footer>
+    &copy; 2026 Nathan's Commission Corner
+</footer>
+
+</body>
+</html>
